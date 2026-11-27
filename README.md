@@ -1,12 +1,12 @@
 ## ⚠️ Atribución / Attribution
 
-> **ES:** Este repositorio es una **adaptación** del proyecto base **[REA — Reverse Engineer Anything](https://github.com/morluto/rea)**, creado y mantenido por **[@morluto](https://github.com/morluto)** (paquete npm [`rea-agents`](https://www.npmjs.com/package/rea-agents), licencia MIT). Todo el crédito del motor de ingeniería inversa, el catálogo de herramientas MCP y la documentación original pertenece a su autor.
+> **ES:** Este repositorio es una **adaptación** del proyecto base **REA (Reverse Engineer Anything)**, https://github.com/morluto/rea, creado y mantenido por **@morluto** (https://github.com/morluto). Paquete npm `rea-agents` (https://www.npmjs.com/package/rea-agents), licencia MIT. Todo el crédito del motor de ingeniería inversa, el catálogo de herramientas MCP y la documentación original pertenece a su autor.
 >
-> **Aporte de esta adaptación ([@rogerrcarvajal](https://github.com/rogerrcarvajal)):** integración y calibración de REA dentro del ecosistema **Google Antigravity** (entorno, skills y flujos de trabajo multi-agente), aplicado en proyectos reales como [COB-Mobile](https://github.com/rogerrcarvajal/COB-Mobile) y [Live Streaming Web App](https://github.com/rogerrcarvajal/live-streaming-web-app).
+> **Aporte de esta adaptación (@rogerrcarvajal, https://github.com/rogerrcarvajal):** integración y calibración de REA dentro del ecosistema **Google Antigravity** (entorno, skills y flujos de trabajo multi-agente), aplicado en proyectos reales como COB-Mobile (https://github.com/rogerrcarvajal/COB-Mobile) y Live Streaming Web App (https://github.com/rogerrcarvajal/live-streaming-web-app).
 >
-> **EN:** This repository is an **adaptation** of the base project **[REA — Reverse Engineer Anything](https://github.com/morluto/rea)**, created and maintained by **[@morluto](https://github.com/morluto)** (npm package [`rea-agents`](https://www.npmjs.com/package/rea-agents), MIT license). All credit for the reverse-engineering engine, the MCP tool catalog and the original documentation belongs to its author.
+> **EN:** This repository is an **adaptation** of the base project **REA (Reverse Engineer Anything)**, https://github.com/morluto/rea, created and maintained by **@morluto** (https://github.com/morluto). npm package `rea-agents` (https://www.npmjs.com/package/rea-agents), MIT license. All credit for the reverse-engineering engine, the MCP tool catalog and the original documentation belongs to its author.
 >
-> **This adaptation's contribution ([@rogerrcarvajal](https://github.com/rogerrcarvajal)):** integration and calibration of REA inside the **Google Antigravity** ecosystem (environment, skills and multi-agent workflows), applied to real projects such as [COB-Mobile](https://github.com/rogerrcarvajal/COB-Mobile) and [Live Streaming Web App](https://github.com/rogerrcarvajal/live-streaming-web-app).
+> **This adaptation's contribution (@rogerrcarvajal, https://github.com/rogerrcarvajal):** integration and calibration of REA inside the **Google Antigravity** ecosystem (environment, skills and multi-agent workflows), applied to real projects such as COB-Mobile (https://github.com/rogerrcarvajal/COB-Mobile) and Live Streaming Web App (https://github.com/rogerrcarvajal/live-streaming-web-app).
 
 ---
 
